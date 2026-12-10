@@ -1,6 +1,6 @@
 <h1 align="center"><b>Hola, soy sebastian</b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-<img align="right" width="290" src="https://placehold.co/290x230/0d1117/8b949e?text=Tu+imagen" alt="Imagen de perfil">
+<img align="right" width="320" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" alt="GIF de perfil">
 
 <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;***Sobre mi ....***
 
