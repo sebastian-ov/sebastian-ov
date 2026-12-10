@@ -1,4 +1,5 @@
 <h1 align="center">Hola, soy Tu Nombre 👋</h1>
+<h1 align="center"><b>Hola, soy sebastian</b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 <img align="right" width="290" src="https://placehold.co/290x230/0d1117/8b949e?text=Tu+imagen" alt="Imagen de perfil">
 
