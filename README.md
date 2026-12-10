@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Tu%20Nombre&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20de%20Software&descAlignY=58&descSize=18" alt="Banner">
+</p>
 <h1 align="center"><b>Hi, I'm Sebastian</b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 <img align="right" width="320" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" alt="Profile GIF">
