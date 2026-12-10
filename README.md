@@ -1,10 +1,9 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d333b,100:768390&height=200&section=header&text=Full%20Stack%20Developer&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Java%20%7C%20Spring%20Boot%20%7C%20Angular&descAlignY=58&descSize=18" alt="Banner">
 </p>
-
 <h1 align="center"><b>Hi, I'm Sebastian</b> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-<img align="right" width="320" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" alt="Profile GIF">
+<img align="right" width="220" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" alt="Profile GIF">
 
 <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;***About me ....***
 
@@ -12,16 +11,12 @@ I'm a software developer currently studying 3D design on my own. I focus on buil
 
 - 🌱 Currently learning and practicing...
   - 3D design (self-taught)
-  - Nest.js
-  - Angular
 - 👯 Open to collaborating and growing through open-source projects.
 - ✔️ Feel free to ask me anything about what I'm learning—happy to help.
-- 💜 Outside of tech, I enjoy streaming, 🎮 playing video games, 🎵 listening to music, and 📖 reading science books.
-- 👾 I share updates and content about development and tech on my social channels—stop by!
+- 👾 Outside of tech, 🎮 playing video games, 🎵 listening to music, and 📖 reading science books.
 - 📫 Reach me at: [solountipoconwifi@gmail.com](mailto:solountipoconwifi@gmail.com)
 
 <br clear="right">
-
 ## My skills
 
 #### Languages
