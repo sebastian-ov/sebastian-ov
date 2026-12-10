@@ -2,7 +2,7 @@
 
 <img align="right" width="290" src="https://placehold.co/290x230/0d1117/8b949e?text=Tu+imagen" alt="Imagen de perfil">
 
-<img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp; *Sobre mí*
+<img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;***Sobre mi ....***
 
 Soy estudiante de ingeniería, actualmente a mitad de mi carrera. Estoy ampliando mis conocimientos tanto en desarrollo front-end como back-end, y trabajo como desarrollador de software en una empresa. Me encanta aprender y construir cosas nuevas, productivas, innovadoras y creativas.
 
