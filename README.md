@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d333b,100:768390&height=200&section=header&text=Sebastian&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20de%20Software&descAlignY=58&descSize=18" alt="Banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d333b,100:768390&height=200&section=header&text=Full%20Stack%20Developer&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Java%20%7C%20Spring%20Boot%20%7C%20Angular&descAlignY=58&descSize=18" alt="Banner">
 </p>
 
 <h1 align="center"><b>Hi, I'm Sebastian</b> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
