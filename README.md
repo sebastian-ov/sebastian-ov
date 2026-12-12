@@ -8,7 +8,7 @@
 
 <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;***About me***
 
-I'm a software developer focused on **Java, Spring Boot and Angular**. I like learning new things, building step by step and sharing the process along the way under **El Tipo con WiFi** / **Solo un Tipo con WiFi**.
+I'm a software developer focused on **Java, Spring Boot and Angular**. I like learning new things, building step by step and sharing the process.
 
 - 🌱 Always learning: backend, frontend and 3D design (self-taught)
 - 💼 Open to internships and junior opportunities
